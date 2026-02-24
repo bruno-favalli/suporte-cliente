@@ -1,0 +1,172 @@
+/* Variáveis para manter o padrão visual */
+:root {
+  --primary-color: #005ca9; /* Azul inspirado na sua atuação na Caixa */
+  --secondary-color: #f4f7f6;
+  --success-color: #28a745;
+  --danger-color: #dc3545;
+  --warning-color: #ffc107;
+  --text-color: #333;
+  --border-radius: 8px;
+  --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+body {
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background-color: var(--secondary-color);
+  color: var(--text-color);
+  margin: 0;
+  padding: 20px;
+}
+
+.blog-container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+header h1 {
+  color: var(--primary-color);
+  font-size: 2.5rem;
+  margin-bottom: 5px;
+}
+
+/* Estilização do Formulário */
+.formulario {
+  background: white;
+  padding: 25px;
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow);
+  margin-bottom: 40px;
+}
+
+.formulario h3 {
+  margin-top: 0;
+  color: var(--primary-color);
+  border-bottom: 2px solid var(--secondary-color);
+  padding-bottom: 10px;
+}
+
+.input-group {
+  margin-bottom: 15px;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  box-sizing: border-box; /* Garante que o padding não quebre a largura */
+  font-size: 1rem;
+}
+
+textarea {
+  height: 100px;
+  resize: vertical;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 5px rgba(0, 92, 169, 0.2);
+}
+
+/* Botões */
+button {
+  cursor: pointer;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  font-weight: bold;
+  transition: transform 0.1s, background 0.3s;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+.btn-registrar {
+  background: var(--primary-color);
+  color: white;
+}
+.btn-salvar {
+  background: var(--success-color);
+  color: white;
+}
+.btn-cancelar {
+  background: #6c757d;
+  color: white;
+  margin-left: 10px;
+}
+
+/* Lista de Tickets (Cards) */
+.feed h2 {
+  border-left: 5px solid var(--primary-color);
+  padding-left: 15px;
+  margin-bottom: 20px;
+}
+
+.post-card {
+  background: white;
+  padding: 20px;
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow);
+  margin-bottom: 20px;
+  border-left: 5px solid var(--warning-color); /* Amarelo indica "pendente" */
+  transition: hover 0.3s;
+}
+
+.post-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.post-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.post-header h3 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.acoes button {
+  padding: 5px 10px;
+  font-size: 0.8rem;
+  margin-left: 5px;
+}
+
+.btn-edit {
+  background: #f8f9fa;
+  border: 1px solid #ddd;
+}
+.btn-edit:hover {
+  background: #e2e6ea;
+}
+
+.btn-resolve {
+  background: var(--success-color);
+  color: white;
+}
+
+.vazio {
+  text-align: center;
+  padding: 40px;
+  background: #e9ecef;
+  border-radius: var(--border-radius);
+  color: #6c757d;
+}
